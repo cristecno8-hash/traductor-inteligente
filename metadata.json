@@ -1,0 +1,6 @@
+{
+  "name": "VozLínea",
+  "description": "Aplicación de escritorio para transcribir y traducir audio línea por línea: inglés en negrita con reproducción individual de voz y traducción al español en estilo light.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
